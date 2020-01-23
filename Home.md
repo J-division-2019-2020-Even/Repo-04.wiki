@@ -63,6 +63,8 @@ Sl.no|constraints
 |6.|Machine should dispense the compost hygienically
 |7.|Dispense 50gm of compost per pot
 
+**PROBLEM DEFINITION**
+Design of the semi-automatic compost mixer and dispenser.Where the machine will be fixed outdoor and the machine will be dispensing the dry components and should be user friendly.The machine should not exceed 5kg of weight and 1 cubic metre of volume the 1 cubic metre ,the budget of the machine should be ready within 4000rs and the storage capacity of 5 litres the machine will be sensing the pots and dispensing the compost and can be used for both fertilizer as well as compost and effiency of the machine will be 2 plants per minute.
 
 
 
