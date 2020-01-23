@@ -43,7 +43,7 @@ sl no.|CONSTRAINTS|
 4|Storage capacity of the container is 5ltr|
 
 **1.5 ESTABLISH FUNCTIONS**
-Sl no.|constraints|
+Sl.no.|constraints|
 01|Dispense compost in pot|
 02|Sensing the pot|
 03|Mixing the compost|
