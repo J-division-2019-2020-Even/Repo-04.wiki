@@ -1,21 +1,21 @@
-Need Statement:
+# 1.PROBLEM DEFINITION
 
-
+Need Statement:A house owner appoints labourers to apply the compost to pots. He wants to reduce the cost of wages for labourers , so he wishes to go for a compost mixing and dispensing machine
 
 ### 1.1 Questions and Answers
-Question|Answer|Objective/Funtion/Constraints
+Question|Answer|Objective/Function/Constraints
 --------|------|----------------------------
 1.Should the machine be automatic or manual|Semi-automatic|Objective
-2.The machine should be fixed or portable|fixed|Objecive
+2.The machine should be fixed or portable|fixed|Objective
 3.Weight of the machine|Min 5kg|Constraints
 4.Budget of machine|4k|Constraints
 5.Efficiency of machine|2 plants per minute|Function
-6.What are additional features|Sensing the pot and dispensing the compost and mixing |funtion
+6.What are additional features|Sensing the pot and dispensing the compost and mixing |function
 7.Quantity of dispensing compost|20-30 seconds and 50 grams|
 8.Size of the machine|1 cubic metre|Constraints
 9.Storage capacity of the container|5 litres|Constraints
 10.Type of the compost|Dry|objective
-11.Can machine designed be used for fertilizer as well as compost|Yes , both|Funtion 
+11.Can machine designed be used for fertilizer as well as compost|Yes , both|Function 
 12.Should the machine be user friendly|Yes|Objective
 13.Where machine will be placed |Outdoor|Objective
 14.Do you want battery backup|Not required
@@ -30,7 +30,7 @@ OBSERVATION FROM SURVEYS|REQUIREMENTS
 2.Cost|machine should be built within 4 thousand
 3.No. of pots it should dispense per minute|the machine should dispense compost  2 pots per minute
 4.Material to be used|the parts used should be non corrosive and non-toxic
-5.The machine should operate for?|the machine should operate for 3 hours continuosly
+5.The machine should operate for?|the machine should operate for 3 hours continuously
 
 **1.3 IDENTIFYING CLIENT'S OBJECTIVES**
 
@@ -64,7 +64,8 @@ Sl.no|constraints
 |7.|Dispense 50gm of compost per pot
 
 **PROBLEM DEFINITION**
-Design of the semi-automatic compost mixer and dispenser.Where the machine will be fixed outdoor and the machine will be dispensing the dry components and should be user friendly.The machine should not exceed 5kg of weight and 1 cubic metre of volume the 1 cubic metre ,the budget of the machine should be ready within 4000rs and the storage capacity of 5 litres the machine will be sensing the pots and dispensing the compost and can be used for both fertilizer as well as compost and effiency of the machine will be 2 plants per minute.
+Design of the semi-automatic compost mixer and dispenser.Where the machine will be fixed outdoor and the machine will be dispensing the dry components and should be user friendly.The machine should not exceed 5kg of weight and 1 cubic metre of volume the 1 cubic metre ,the budget of the machine should be ready within 4000rs and the storage capacity of 5 litres the machine will be sensing the pots and dispensing the compost and can be used for both fertilizer as well as compost and 
+efficiency of the machine will be 2 plants per minute.
 
 
 
