@@ -20,27 +20,36 @@ Question|Answer|Objective/Funtion/Constraints
 13.Where machine will be placed |Outdoor|Objective
 14.Do you want battery backup|Not required
 15.Do you want watering facility|No
-16.Do you want solar backup|No
+16.Do you want solar backup|No|
+
 **1.2 BASIC SURVEY AND REQUIREMENTS**
-OBSERVAtion FROM SURVEYS|REQUIRMENTS|
-1.Weight of machine|it should not be portable,light weight and semi automatic|
-2.Cost|machine should be built within 4 thousand|
-3.No. of pots it should dispense per minute|the machine should dispense compost  2 pots per minute|
-4.Material to be used|the parts used should be non corrosive and non-toxic|
-5.The machine should operate for?|the machine should operate for 3 hours continuosly|
+
+OBSERVATION FROM SURVEYS|REQUIREMENTS
+------------------------|------------
+1.Weight of machine|it should not be portable,light weight and semi automatic
+2.Cost|machine should be built within 4 thousand
+3.No. of pots it should dispense per minute|the machine should dispense compost  2 pots per minute
+4.Material to be used|the parts used should be non corrosive and non-toxic
+5.The machine should operate for?|the machine should operate for 3 hours continuosly
+
 **1.3 IDENTIFYING CLIENT'S OBJECTIVES**
-sl no.|OBJECTIVES|
-01|Machine should be semi automatic|
-02|machine should be non portable|
-03|machine should be user friendly|
-04|machine should be placed outdoor|
+
+sl no.|OBJECTIVES
+------|----------
+01|Machine should be semi automatic
+02|machine should be non portable
+03|machine should be user friendly
+04|machine should be placed outdoor
+
 **1.4 IDENTIFY CONSTRAINTS**
-sl no.|CONSTRAINTS|
-1|Weight should be min of 5kg.|
-2|Budget should be around 4 thousand|
-2|Quantity of the compost is 50gm per pot|
-3|Size of the machine should be 1 cubic metre| 
-4|Storage capacity of the container is 5ltr|
+
+sl no.|CONSTRAINTS
+------|------------
+1|Weight should be min of 5kg.
+2|Budget should be around 4 thousand
+2|Quantity of the compost is 50gm per pot
+3|Size of the machine should be 1 cubic metre
+4|Storage capacity of the container is 5ltr
 
 **1.5 ESTABLISH FUNCTIONS**
 
