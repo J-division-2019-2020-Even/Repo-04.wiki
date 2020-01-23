@@ -23,7 +23,6 @@ Question|Answer|Objective/Funtion/Constraints
 16.Do you want solar backup|No
 **1.2 BASIC SURVEY AND REQUIREMENTS**
 OBSERVAtion FROM SURVEYS|REQUIRMENTS|
-------------------------|-----------|
 1.Weight of machine|it should not be portable,light weight and semi automatic|
 2.Cost|machine should be built within 4 thousand|
 3.No. of pots it should dispense per minute|the machine should dispense compost  2 pots per minute|
