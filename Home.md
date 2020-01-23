@@ -43,15 +43,16 @@ sl no.|CONSTRAINTS|
 4|Storage capacity of the container is 5ltr|
 
 **1.5 ESTABLISH FUNCTIONS**
-Sl.no|constraints|
------|-----------|
-01|Dispense compost in pot|
-02|Sensing the pot|
-03|Mixing the compost|
-04|Efficiency should be 2 pots per minute|
-05|Machine designed should be used to mix both compost and fertilizer|
-06|Machine should dispense the compost hygienically|
-07|Dispense 50gm of compost per pot|
+
+Sl.no|constraints
+|----|------------
+|1.|Dispense compost in pot
+|2.|Sensing the pot
+|3.|Mixing the compost
+|4.|Efficiency should be 2 pots per minute
+|5.|Machine designed should be used to mix both compost and fertilizer
+|6.|Machine should dispense the compost hygienically
+|7.|Dispense 50gm of compost per pot
 
 
 
