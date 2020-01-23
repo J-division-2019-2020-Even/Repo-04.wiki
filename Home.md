@@ -34,6 +34,24 @@ sl no.|OBJECTIVES|
 02|machine should be non portable|
 03|machine should be user friendly|
 04|machine should be placed outdoor|
+**1.4 IDENTIFY CONSTRAINTS**
+sl no.|CONSTRAINTS|
+1|Weight should be min of 5kg.|
+2|Budget should be around 4 thousand|
+2|Quantity of the compost is 50gm per pot|
+3|Size of the machine should be 1 cubic metre| 
+4|Storage capacity of the container is 5ltr|
+
+**1.5 ESTABLISH FUNCTIONS**
+Sl no.|constraints|
+01|Dispense compost in pot|
+02|Sensing the pot|
+03|Mixing the compost|
+04|Efficiency should be 2 pots per minute|
+05|Machine designed should be used to mix both compost and fertilizer|
+06|Machine should dispense the compost hygienically|
+07|Dispense 50gm of compost per pot|
+
 
 
 
