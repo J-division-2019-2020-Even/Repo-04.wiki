@@ -1,34 +1,23 @@
-# **AGRICULTURE MECHANIZATION**
- Mechanised agriculture is the process of using agricultural machinery to mechanise the work of agriculture, greatly increasing farm worker productivity.
+Need Statement:
 
-## **WHY WE NEED AGRICULTURE MECHANIZATION?**
-1. It increases production.
-2. It increases efficiency.
-3. It increases the yeild of land.
-4. It decreases labour requirement. 
 
-### Existing Projects
-1. [Compost Mixing Machine](https://youtu.be/kMYhSey5sGI)
-   ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSmOUGmRya-N9vzF0KdhJGsKYuIPSdjG8z4uoxdJUKUkaQikigf)
-2. [Rotating Composter ](https://youtu.be/Vt4Nk3ciLis)
 
-   ![](https://images-na.ssl-images-amazon.com/images/I/41X6xo5VYNL._AC_.jpg)
-
-3. [Conveyor Belt](https://youtu.be/UsF5Isjdgw4)
- ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTEFaDMktiIPzrQVhyq4YF8h-RbTNriccepNaP1gxzo6KMqNAqB)
-
-4.[Automatic Compost Machine](https://youtu.be/u1BoL1eciNc)
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQYRT8hsEarqdWGDVl0--RmZmBZti3ujX1ogEs9i7uyMyQhRrkE)
-
-5.[Food Waste Compost Machine](https://youtu.be/ZQXA2VPIpfw)
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTtnBMeql9BPlfc8G94qZYcHPCIfU6LSZ_PTZ-Zm0Bp-Fbhvgyu)
-
-6.[Ribbon Mixer](https://youtu.be/18ypfMT7Rvo)
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSCaYgnmICZwi2097b8k_NtH4p2OD-b0_ihfNze5QkpIvuXPO6q)
-
-7.[Planatery Mixer ](https://youtu.be/zm2pm4fLUgc)
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSYyLtu7JzQuoJ6S0sc20MMcujAFuK3YwPOA4V9l_u7ZBEmr-6H)
+### 1.1 Questions and Answers
+Question|Answer|Objective/Funtion/Constraints
+--------|------|----------------------------
+1.Should the machine be automatic or manual|Semi-automatic|Objective
+2.The machine should be fixed or portable|fixed|Objecive
+3.Weight of the machine|Min 5kg|Constraints
+4.Budget of machine|4k|Constraints
+5.Efficiency of machine|2 plants per minute|Function
+6.What are additional features|Sensing the pot and dispensing the compost and mixing |funtion
+7.Quantity of dispensing compost|20-30 seconds and 50 grams|
+8.Size of the machine|1 cubic metre|Constraints
+9.Storage capacity of the container|5 litres|Constraints
+10.Type of the compost|Dry|objective
+11.Can machine designed be used for fertilizer as well as compost|Yes , both|Funtion 
+12.Should the machine be user friendly|Yes|Objective
+13.Where machine will be placed |Outdoor|Objective
+14.Do you want battery backup|Not required
+15.Do you want watering facility|No
+16.Do you want solar backup|No
