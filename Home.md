@@ -28,5 +28,12 @@ OBSERVAtion FROM SURVEYS|REQUIRMENTS|
 3.No. of pots it should dispense per minute|the machine should dispense compost  2 pots per minute|
 4.Material to be used|the parts used should be non corrosive and non-toxic|
 5.The machine should operate for?|the machine should operate for 3 hours continuosly|
+**1.3 IDENTIFYING CLIENT'S OBJECTIVES**
+sl no.|OBJECTIVES|
+01|Machine should be semi automatic|
+02|machine should be non portable|
+03|machine should be user friendly|
+04|machine should be placed outdoor|
+
 
 
