@@ -1,4 +1,3 @@
-# Gathering Pertinent Information 
 # **AGRICULTURE MECHANIZATION**
  Mechanised agriculture is the process of using agricultural machinery to mechanise the work of agriculture, greatly increasing farm worker productivity.
 
