@@ -1,4 +1,4 @@
-# 1.PROBLEM DEFINITION
+## 1.PROBLEM DEFINITION
 
 Need Statement:A house owner appoints labourers to apply the compost to pots. He wants to reduce the cost of wages for labourers , so he wishes to go for a compost mixing and dispensing machine
 
