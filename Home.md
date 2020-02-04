@@ -26,11 +26,11 @@ Question|Answer|Objective/Function/Constraints
 
 OBSERVATION FROM SURVEYS|REQUIREMENTS
 ------------------------|------------
-1.Weight of machine|it should not be portable,light weight and semi automatic
-2.Cost|machine should be built within 4 thousand
+1.Weight of machine|Light weight 
+2.Cost|machine should be built within 4000rs
 3.No. of pots it should dispense per minute|the machine should dispense compost  2 pots per minute
 4.Material to be used|the parts used should be non corrosive and non-toxic
-5.The machine should operate for?|the machine should operate for 3 hours continuously
+5.Duration of operation of machine|the machine should operate for 3 hours continuously
 
 **1.3 IDENTIFYING CLIENT'S OBJECTIVES**
 
