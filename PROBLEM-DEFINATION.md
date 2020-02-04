@@ -53,7 +53,7 @@ sl no.|CONSTRAINTS
 
 **1.5 ESTABLISH FUNCTIONS**
 
-Sl.no|constraints
+Sl.no|FUNCTIONS
 |----|------------
 |1.|Dispense compost in pot
 |2.|Sensing the pot
