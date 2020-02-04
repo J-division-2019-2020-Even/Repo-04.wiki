@@ -7,6 +7,8 @@
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-04/blob/master/WhatsApp%20Image%202020-02-04%20at%209.07.41%20AM.jpeg?raw=true)
 
+![](https://github.com/J-division-2019-2020-Even/Repo-04/blob/master/WhatsApp%20Image%202020-02-04%20at%209.06.17%20AM.jpeg?raw=true)
+
 
 
 
