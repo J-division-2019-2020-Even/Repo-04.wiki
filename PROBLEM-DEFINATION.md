@@ -9,7 +9,7 @@ Question|Answer|Objective/Function/Constraints
 2.The machine should be fixed or portable|fixed|Objective
 3.Weight of the machine|Min 5kg|Constraints
 4.Budget of machine|4k|Constraints
-5.Efficiency of machine|2 plants per minute|Function
+5.Efficiency of machine|2 plants per minute|Constraints
 6.What are additional features|Sensing the pot and dispensing the compost and mixing |function
 7.Quantity of dispensing compost|20-30 seconds and 50 grams|
 8.Size of the machine|1 cubic metre|Constraints
@@ -50,6 +50,10 @@ sl no.|CONSTRAINTS
 2|Quantity of the compost is 50gm per pot
 3|Size of the machine should be 1 cubic metre
 4|Storage capacity of the container is 5ltr
+5|Efficiency should be 2 pots per minute
+6|Dispense 50gm of compost per pot
+
+
 
 **1.5 ESTABLISH FUNCTIONS**
 
@@ -58,10 +62,9 @@ Sl.no|FUNCTIONS
 |1.|Dispense compost in pot
 |2.|Sensing the pot
 |3.|Mixing the compost
-|4.|Efficiency should be 2 pots per minute
-|5.|Machine designed should be used to mix both compost and fertilizer
-|6.|Machine should dispense the compost hygienically
-|7.|Dispense 50gm of compost per pot
+|4.|Machine designed should be used to mix both compost and fertilizer
+|5.|Machine should dispense the compost hygienically
+|6.|Machine should take soil,compost,cocopeat and mix it in a container proportionally
 
 **PROBLEM DEFINITION**
 Design of the semi-automatic compost mixer and dispenser.Where the machine will be fixed outdoor and the machine will be dispensing the dry components and should be user friendly.The machine should not exceed 5kg of weight and 1 cubic metre of volume the 1 cubic metre ,the budget of the machine should be ready within 4000rs and the storage capacity of 5 litres the machine will be sensing the pots and dispensing the compost and can be used for both fertilizer as well as compost and 
