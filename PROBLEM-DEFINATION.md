@@ -11,7 +11,7 @@ Question|Answer|Objective/Function/Constraints
 4.Budget of machine|4k|Constraints
 5.Efficiency of machine|2 plants per minute|Constraints
 6.What are additional features|Sensing the pot and dispensing the compost and mixing |function
-7.Quantity of dispensing compost|20-30 seconds and 50 grams|
+7.Quantity of dispensing compost|20-30 seconds and 50 grams|constraint
 8.Size of the machine|1 cubic metre|Constraints
 9.Storage capacity of the container|5 litres|Constraints
 10.Type of the compost|Dry|objective
