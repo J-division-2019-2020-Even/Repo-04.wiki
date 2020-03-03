@@ -6,7 +6,7 @@ Need Statement:A house owner appoints labourers to apply the compost to pots. He
 Question|Answer|Objective/Function/Constraints
 --------|------|----------------------------
 1.Should the machine be automatic or manual|Semi-automatic|Objective
-2.The machine should be fixed or portable|fixed|Objective
+2.The machine should be fixed or portable|portable|Objective
 3.Weight of the machine|Min 5kg|Constraints
 4.Budget of machine|4k|Constraints
 5.Efficiency of machine|2 plants per minute|Constraints
@@ -37,7 +37,7 @@ OBSERVATION FROM SURVEYS|REQUIREMENTS
 sl no.|OBJECTIVES
 ------|----------
 01|Machine should be semi automatic
-02|machine should be non portable
+02|machine should be portable
 03|machine should be user friendly
 04|machine should be placed outdoor
 
@@ -67,7 +67,7 @@ Sl.no|FUNCTIONS
 |6.|Machine should take soil,compost,cocopeat and mix it in a container proportionally
 
 **PROBLEM DEFINITION**
-Design of the semi-automatic compost mixer and dispenser.Where the machine will be fixed outdoor and the machine will be dispensing the dry components and should be user friendly.The machine should not exceed 5kg of weight and 1 cubic metre of volume the 1 cubic metre ,the budget of the machine should be ready within 4000rs and the storage capacity of 5 litres the machine will be sensing the pots and dispensing the compost and can be used for both fertilizer as well as compost and 
+Design of the semi-automatic compost mixer and dispenser.Where the machine will be portable and the machine will be dispensing the dry components and should be user friendly.The machine should not exceed 5kg of weight and 1 cubic metre of volume the 1 cubic metre ,the budget of the machine should be ready within 4000rs and the storage capacity of 5 litres the machine will be sensing the pots and dispensing the compost and can be used for both fertilizer as well as compost and 
 efficiency of the machine will be 2 plants per minute.
 
 
